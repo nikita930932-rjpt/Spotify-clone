@@ -1,0 +1,362 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    color: #fff;
+    background-color: #000;
+    overflow: hidden;
+    padding: 0.5rem;
+}
+
+.main{
+    display: flex;
+    height: 100vh;
+}
+
+
+.sidebar{
+    background-color: #000;
+    width: 340px;
+    border-radius: 1rem;
+    margin-right: 0.5rem;
+}
+
+.main-content{
+    background-color: #121212;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    padding: 0 1.2rem 0 1rem ;
+}
+
+.music-player{
+    background-color: #000;
+    width: 100%;
+    position: fixed;
+    bottom: 0px;
+    height: 72px;
+    left: 5px;
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav{
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem 0.75rem ;
+    z-index: 10;
+}
+
+.nav-option{
+    line-height: 2.5rem;
+    opacity: 0.7;
+    padding:0.5rem 0.75rem ;
+}
+
+.nav-option:hover{
+    opacity: 1;
+}
+
+
+.nav-option i{
+    font-size: 1.25rem;    
+}
+
+.nav-option a{
+    font-size: 1rem;
+    margin-left: 1rem;
+}
+
+.lib-option img{
+    height: 1.25rem;
+    width: 1.25rem;
+    margin: 0rem 0.73rem;
+}
+
+.library{
+    background-color: #121212;
+    border-radius: 1rem;
+    height: 65%;
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem ;
+    border-radius: 10px;
+}
+
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+.icons{
+    font-size: 1.25rem;
+    display: flex;
+}
+
+.icons i{
+    opacity: 0.7;
+    margin-right: 1rem;
+}
+
+.icons i:hover{
+    opacity: 1;
+}
+
+.box{
+    background-color: #232323;
+    height: 7.3rem;
+    margin: 1.85rem 0 0.5rem 0;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1.25rem ;
+}
+
+.box-p1{
+    font-size: 1rem;
+    font-weight: 700;
+    /* margin: 0.5rem 0 0.5rem 0; ; */
+}
+
+.box-p2{
+    font-size: 0.85rem;
+    /* margin: 0.5rem 0 0.5rem 0;  */
+}
+
+.badge{
+    background-color: #fff;
+    border: none;
+    border-radius: 100px;
+    padding:0.25rem 1rem ;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    height: 2rem;
+    width: fit-content;
+}
+
+.dark-badge{
+    background-color: #000;
+    color: #fff;
+    border: 1.5px solid #fff 
+}
+
+.sticky-nav{
+    position: sticky;
+    top: 0;
+    background-color: #121212;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+
+
+@media (max-width:1000px){
+    .hide{
+        display: none;
+    }
+}
+
+.card-img{
+    width: 100%;
+    border-radius: 0.3rem;
+}
+.card{
+    background-color: #232323;
+    width: 150px;
+    border-radius: 0.3rem;
+    padding: 1rem;
+    margin-left: 1.5rem;
+    margin-top: 1.4rem;
+}
+
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-title{
+    font-weight: 600;
+}
+
+.card-info{
+    font-size: 0.85rem; 
+    opacity: 0.75;
+}
+
+.footer{
+    height: 300px;
+    width: 93%;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+
+.line{
+    height:40%;
+    width:90%;
+    border-top: 1px solid white;
+    opacity:0.5;
+}
+
+.music-player{
+    display: flex;
+}
+
+ .album{
+    width: 30%; 
+    display: flex;
+    /* text-align: center; */
+} 
+
+.player{
+    width:40%
+}
+    
+.controls{
+    width: 30%;
+}
+
+ .album img{
+    height: 56px;
+    width: 56px;
+    margin-top: 0.5rem;
+    margin-left: 0.8rem;
+    border-radius: 3px;
+}
+
+.album-text{
+    margin-left: 0.7rem ;
+    margin-top: 0.8rem;
+}
+
+.album-title{
+    /* margin-bottom: 1.8rem; */
+    font-size: 0.8rem;
+    opacity: 0.9;
+} 
+
+.album-content{
+    opacity: 0.7;
+    font-size: 0.7rem;
+    /* margin-bottom: 1.rem; */
+    display: flex;
+    flex-wrap: wrap;
+} 
+
+
+.album .plus-icon{
+    margin-top: 1.1rem;
+    margin-left: 0.4rem;
+    opacity: 0.6;
+    font-size: 20px;
+}
+
+.player-controls{
+    margin-left:80px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* .player-controls img{
+    height: 16px;
+    margin-top: 1.6rem; 
+    margin-right: 2rem;
+    opacity: 0.5rem;
+
+}  */
+
+/* #play-btn {
+    height: 32px;
+    width: 32px;
+    margin-right: 1.5rem; 
+    margin-top: 0.5rem;
+
+} */
+
+.player-controls-icons{
+    height: 1rem;
+    margin-right: 1.75rem;
+    margin-top: 0.7rem;
+    opacity: 0.7;
+}
+
+.playback-bar{
+    margin-left: 100px;
+}
+
+/* .playback-bar input{
+    width: 200px;
+}  */
+
+.player-controls-icons:hover{
+    opacity: 1;
+}
+
+.progress-bar{
+    width: 70%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.progress-bar::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius:100px;
+    height: 0.2rem;
+}
+
+.progress-bar::-webkit-slider-thumb{
+    appearance: none;
+    height: 0.7rem;
+    width: 0.7rem;
+    background-color: #1bd768;
+    border-radius: 50%;
+    margin-top: -4px;
+    
+}
+
+.controlss{
+    margin-left: 5rem;
+    opacity: 0.7;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.controlss img{
+    margin-top: 1.5rem;
+    height: 18px;
+}
+
+.controlss i{
+    margin-left: 1rem;
+        margin-top: 1.6rem;
+}
+
+.vol::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius:100px;
+    height: 0.3rem;
+    
+}
+
+.vol::-webkit-slider-thumb{
+    appearance: none;
+    height: 0.3rem;
+    width: 0.3rem;
+    background-color: #1bd768;
+    border-radius: 50%;
+    margin-top: -6px;
+}
+
+.control-expand{
+    margin-left: -2rem;
+    opacity: 0.2;
+}
